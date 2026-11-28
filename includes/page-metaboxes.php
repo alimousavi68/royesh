@@ -55,24 +55,28 @@ function royesh_get_template_defaults($template_file = '') {
             '_royesh_hero_desc'     => 'ما در رویش، با تکیه بر تحلیل‌های دقیق و شناخت بازار، راهکارهایی هوشمندانه و شخصی‌سازی شده برای توسعه ظرفیت‌های مالی و کسب‌وکار شما ارائه می‌دهیم.',
             '_royesh_srv_1_badge'   => 'شتاب‌دهنده رشد',
             '_royesh_srv_1_title'   => 'خدمات تأمین مالی',
+            '_royesh_srv_1_caption' => 'سرمایه‌گذاری پویا',
             '_royesh_srv_1_desc'    => 'طراحی و ارائه راهکارهای تأمین منابع مالی متناسب با ساختار و نیاز کسب‌وکارها، به عنوان شتاب‌دهنده‌ای برای رشد و توسعه پایدار سازمان شما عمل می‌کند. ما در این مسیر تمام مراحل را هموار می‌سازیم.',
             '_royesh_srv_1_bullets' => "تأمین مالی از طریق بازار پول و بازار سرمایه\nطراحی و انتشار اوراق بهادار و مشارکت\nجذب سرمایه‌گذار و هم‌سرمایه‌گذاری ریسک‌پذیر\nساختاردهی به مشارکت‌های استراتژیک مالی",
             '_royesh_srv_1_btn'     => 'درخواست مشاوره تأمین مالی',
 
             '_royesh_srv_2_badge'   => 'توسعه اعتبار',
             '_royesh_srv_2_title'   => 'خدمات اعتباری',
+            '_royesh_srv_2_caption' => 'توسعه اعتبار',
             '_royesh_srv_2_desc'    => 'طراحی سازوکارهای اعتباری، ارزیابی ظرفیت‌ها و توسعه راهکارهای اعتباری مؤثر به شما کمک می‌کند تا بهینه‌ترین منابع اعتباری بازار را با حداقل ریسک و فرآیند اداری دریافت کنید.',
             '_royesh_srv_2_bullets' => "مشاوره و تسهیل اخذ تسهیلات بانکی\nتسهیل فرآیند صدور ضمانت‌نامه‌ها و اعتبارات اسنادی\nارزیابی و رتبه‌بندی اعتباری شرکت‌ها\nطراحی و تحلیل خط‌مشی‌های اعتباردهی به مشتریان",
             '_royesh_srv_2_btn'     => 'درخواست مشاوره خدمات اعتباری',
 
             '_royesh_srv_3_badge'   => 'پویایی مالی',
             '_royesh_srv_3_title'   => 'مدیریت نقدینگی',
+            '_royesh_srv_3_caption' => 'مدیریت بهینه جریان نقد',
             '_royesh_srv_3_desc'    => 'بهینه‌سازی جریان‌های نقدی و ارتقای بازدهی منابع کوتاه‌مدت، تضمین‌کننده بقا و پویایی روزمره هر کسب‌وکار در شرایط متغیر اقتصادی است. با رویکردهای تخصصی ما جریان‌های نقدی خود را ایمن کنید.',
             '_royesh_srv_3_bullets' => "پیش‌بینی هوشمند و منظم جریان وجوه نقد\nمدیریت و بهینه‌سازی سرمایه در گردش\nطراحی الگوهای بهینه پرداخت و دریافت\nمدیریت سرمایه‌گذاری‌های کوتاه‌مدت وجوه مازاد",
             '_royesh_srv_3_btn'     => 'درخواست مشاوره نقدینگی',
 
             '_royesh_srv_4_badge'   => 'ارزش‌آفرینی پایدار',
             '_royesh_srv_4_title'   => 'مدیریت دارایی',
+            '_royesh_srv_4_caption' => 'مدیریت سبد دارایی',
             '_royesh_srv_4_desc'    => 'ارزیابی، ساختاردهی و مدیریت استراتژیک دارایی‌ها با رویکرد خلق ارزش پایدار، به شما کمک می‌کند ارزش دارایی‌های خود را در بلندمدت حفظ کرده و توسعه دهید.',
             '_royesh_srv_4_bullets' => "تشکیل و مدیریت پرتفوی اختصاصی متناسب با اهداف ریسک\nارزیابی و ارزش‌گذاری علمی دارایی‌های مشهود و نامشهود\nمشاوره در زمینه بهینه‌سازی سبد دارایی‌ها\nپایش مستمر و بازنگری دوره‌ای عملکرد سبد سرمایه‌گذاری",
             '_royesh_srv_4_btn'     => 'درخواست مشاوره مدیریت دارایی',
@@ -254,24 +258,28 @@ function royesh_render_page_metabox($post) {
     // مقادیر تب خدمات ما از دیتابیس
     $srv_1_badge   = royesh_get_page_meta($post->ID, '_royesh_srv_1_badge', '');
     $srv_1_title   = royesh_get_page_meta($post->ID, '_royesh_srv_1_title', '');
+    $srv_1_caption = royesh_get_page_meta($post->ID, '_royesh_srv_1_caption', '');
     $srv_1_desc    = royesh_get_page_meta($post->ID, '_royesh_srv_1_desc', '');
     $srv_1_bullets = royesh_get_page_meta($post->ID, '_royesh_srv_1_bullets', '');
     $srv_1_btn     = royesh_get_page_meta($post->ID, '_royesh_srv_1_btn', '');
 
     $srv_2_badge   = royesh_get_page_meta($post->ID, '_royesh_srv_2_badge', '');
     $srv_2_title   = royesh_get_page_meta($post->ID, '_royesh_srv_2_title', '');
+    $srv_2_caption = royesh_get_page_meta($post->ID, '_royesh_srv_2_caption', '');
     $srv_2_desc    = royesh_get_page_meta($post->ID, '_royesh_srv_2_desc', '');
     $srv_2_bullets = royesh_get_page_meta($post->ID, '_royesh_srv_2_bullets', '');
     $srv_2_btn     = royesh_get_page_meta($post->ID, '_royesh_srv_2_btn', '');
 
     $srv_3_badge   = royesh_get_page_meta($post->ID, '_royesh_srv_3_badge', '');
     $srv_3_title   = royesh_get_page_meta($post->ID, '_royesh_srv_3_title', '');
+    $srv_3_caption = royesh_get_page_meta($post->ID, '_royesh_srv_3_caption', '');
     $srv_3_desc    = royesh_get_page_meta($post->ID, '_royesh_srv_3_desc', '');
     $srv_3_bullets = royesh_get_page_meta($post->ID, '_royesh_srv_3_bullets', '');
     $srv_3_btn     = royesh_get_page_meta($post->ID, '_royesh_srv_3_btn', '');
 
     $srv_4_badge   = royesh_get_page_meta($post->ID, '_royesh_srv_4_badge', '');
     $srv_4_title   = royesh_get_page_meta($post->ID, '_royesh_srv_4_title', '');
+    $srv_4_caption = royesh_get_page_meta($post->ID, '_royesh_srv_4_caption', '');
     $srv_4_desc    = royesh_get_page_meta($post->ID, '_royesh_srv_4_desc', '');
     $srv_4_bullets = royesh_get_page_meta($post->ID, '_royesh_srv_4_bullets', '');
     $srv_4_btn     = royesh_get_page_meta($post->ID, '_royesh_srv_4_btn', '');
@@ -655,7 +663,7 @@ function royesh_render_page_metabox($post) {
                 
                 <div class="royesh-section">
                     <h4 class="royesh-sec-head">۱. خدمات تأمین مالی</h4>
-                    <div class="royesh-row">
+                    <div class="royesh-row-3">
                         <div class="royesh-group">
                             <label class="royesh-label">برچسب بالای تیتر:</label>
                             <input type="text" class="royesh-input" name="royesh_srv_1_badge" value="<?php echo esc_attr($srv_1_badge); ?>" />
@@ -663,6 +671,10 @@ function royesh_render_page_metabox($post) {
                         <div class="royesh-group">
                             <label class="royesh-label">عنوان اصلی خدمت:</label>
                             <input type="text" class="royesh-input" name="royesh_srv_1_title" value="<?php echo esc_attr($srv_1_title); ?>" />
+                        </div>
+                        <div class="royesh-group">
+                            <label class="royesh-label">متن کپشن روی کارت تصویر:</label>
+                            <input type="text" class="royesh-input" name="royesh_srv_1_caption" value="<?php echo esc_attr($srv_1_caption); ?>" />
                         </div>
                     </div>
                     <div class="royesh-group">
@@ -681,7 +693,7 @@ function royesh_render_page_metabox($post) {
 
                 <div class="royesh-section">
                     <h4 class="royesh-sec-head">۲. خدمات اعتباری</h4>
-                    <div class="royesh-row">
+                    <div class="royesh-row-3">
                         <div class="royesh-group">
                             <label class="royesh-label">برچسب بالای تیتر:</label>
                             <input type="text" class="royesh-input" name="royesh_srv_2_badge" value="<?php echo esc_attr($srv_2_badge); ?>" />
@@ -689,6 +701,10 @@ function royesh_render_page_metabox($post) {
                         <div class="royesh-group">
                             <label class="royesh-label">عنوان اصلی خدمت:</label>
                             <input type="text" class="royesh-input" name="royesh_srv_2_title" value="<?php echo esc_attr($srv_2_title); ?>" />
+                        </div>
+                        <div class="royesh-group">
+                            <label class="royesh-label">متن کپشن روی کارت تصویر:</label>
+                            <input type="text" class="royesh-input" name="royesh_srv_2_caption" value="<?php echo esc_attr($srv_2_caption); ?>" />
                         </div>
                     </div>
                     <div class="royesh-group">
@@ -707,7 +723,7 @@ function royesh_render_page_metabox($post) {
 
                 <div class="royesh-section">
                     <h4 class="royesh-sec-head">۳. مدیریت نقدینگی</h4>
-                    <div class="royesh-row">
+                    <div class="royesh-row-3">
                         <div class="royesh-group">
                             <label class="royesh-label">برچسب بالای تیتر:</label>
                             <input type="text" class="royesh-input" name="royesh_srv_3_badge" value="<?php echo esc_attr($srv_3_badge); ?>" />
@@ -715,6 +731,10 @@ function royesh_render_page_metabox($post) {
                         <div class="royesh-group">
                             <label class="royesh-label">عنوان اصلی خدمت:</label>
                             <input type="text" class="royesh-input" name="royesh_srv_3_title" value="<?php echo esc_attr($srv_3_title); ?>" />
+                        </div>
+                        <div class="royesh-group">
+                            <label class="royesh-label">متن کپشن روی کارت تصویر:</label>
+                            <input type="text" class="royesh-input" name="royesh_srv_3_caption" value="<?php echo esc_attr($srv_3_caption); ?>" />
                         </div>
                     </div>
                     <div class="royesh-group">
@@ -733,7 +753,7 @@ function royesh_render_page_metabox($post) {
 
                 <div class="royesh-section">
                     <h4 class="royesh-sec-head">۴. مدیریت دارایی</h4>
-                    <div class="royesh-row">
+                    <div class="royesh-row-3">
                         <div class="royesh-group">
                             <label class="royesh-label">برچسب بالای تیتر:</label>
                             <input type="text" class="royesh-input" name="royesh_srv_4_badge" value="<?php echo esc_attr($srv_4_badge); ?>" />
@@ -741,6 +761,10 @@ function royesh_render_page_metabox($post) {
                         <div class="royesh-group">
                             <label class="royesh-label">عنوان اصلی خدمت:</label>
                             <input type="text" class="royesh-input" name="royesh_srv_4_title" value="<?php echo esc_attr($srv_4_title); ?>" />
+                        </div>
+                        <div class="royesh-group">
+                            <label class="royesh-label">متن کپشن روی کارت تصویر:</label>
+                            <input type="text" class="royesh-input" name="royesh_srv_4_caption" value="<?php echo esc_attr($srv_4_caption); ?>" />
                         </div>
                     </div>
                     <div class="royesh-group">
@@ -976,15 +1000,19 @@ function royesh_save_page_metabox_data($post_id) {
         'royesh_tl_3_title'     => '_royesh_tl_3_title',
         'royesh_srv_1_badge'    => '_royesh_srv_1_badge',
         'royesh_srv_1_title'    => '_royesh_srv_1_title',
+        'royesh_srv_1_caption'  => '_royesh_srv_1_caption',
         'royesh_srv_1_btn'      => '_royesh_srv_1_btn',
         'royesh_srv_2_badge'    => '_royesh_srv_2_badge',
         'royesh_srv_2_title'    => '_royesh_srv_2_title',
+        'royesh_srv_2_caption'  => '_royesh_srv_2_caption',
         'royesh_srv_2_btn'      => '_royesh_srv_2_btn',
         'royesh_srv_3_badge'    => '_royesh_srv_3_badge',
         'royesh_srv_3_title'    => '_royesh_srv_3_title',
+        'royesh_srv_3_caption'  => '_royesh_srv_3_caption',
         'royesh_srv_3_btn'      => '_royesh_srv_3_btn',
         'royesh_srv_4_badge'    => '_royesh_srv_4_badge',
         'royesh_srv_4_title'    => '_royesh_srv_4_title',
+        'royesh_srv_4_caption'  => '_royesh_srv_4_caption',
         'royesh_srv_4_btn'      => '_royesh_srv_4_btn',
         'royesh_cnt_form_title' => '_royesh_cnt_form_title',
         'royesh_cnt_form_btn'   => '_royesh_cnt_form_btn',

@@ -543,7 +543,26 @@
         }
 
         // 12. Blog & News Swiper Slider Initialization
-        if (typeof Swiper !== 'undefined' && document.querySelector('.blog-swiper')) {
+        const blogSwiperEl = document.querySelector('.blog-swiper');
+        if (typeof Swiper !== 'undefined' && blogSwiperEl) {
+            const wrapperEl = blogSwiperEl.querySelector('.swiper-wrapper');
+            const originalSlides = wrapperEl ? Array.from(wrapperEl.children) : [];
+            const realSlideCount = originalSlides.length;
+            let hasClonedSlides = false;
+
+            // Swiper 11 loop + centeredSlides + slidesPerView: 3 requires >= 6 slides
+            // so both adjacent cards around the centered active card render on initial load.
+            if (wrapperEl && realSlideCount > 0 && realSlideCount < 6) {
+                while (wrapperEl.children.length < 6) {
+                    originalSlides.forEach(slide => {
+                        const clone = slide.cloneNode(true);
+                        clone.setAttribute('aria-hidden', 'true');
+                        wrapperEl.appendChild(clone);
+                    });
+                }
+                hasClonedSlides = true;
+            }
+
             new Swiper('.blog-swiper', {
                 slidesPerView: 1,
                 spaceBetween: 24,
@@ -572,6 +591,19 @@
                         slidesPerView: 3,
                         spaceBetween: 28,
                         centeredSlides: true,
+                    },
+                },
+                on: {
+                    paginationUpdate: function (swiper) {
+                        if (hasClonedSlides && swiper.pagination && swiper.pagination.bullets) {
+                            const activeReal = swiper.realIndex % realSlideCount;
+                            swiper.pagination.bullets.forEach((bullet, idx) => {
+                                if (idx >= realSlideCount) {
+                                    bullet.style.display = 'none';
+                                }
+                                bullet.classList.toggle('swiper-pagination-bullet-active', idx === activeReal);
+                            });
+                        }
                     },
                 },
             });
