@@ -139,7 +139,7 @@ $c4_link  = !empty($c4_raw) ? (str_starts_with($c4_raw, 'http') ? $c4_raw : (str
                 <div class="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 sm:gap-y-12 justify-items-center lg:flex lg:items-start lg:justify-between lg:min-w-0 lg:gap-5 px-2 pt-2 pb-12">
 
                     <!-- CARD 4 -->
-                    <div id="v-service-card-4" class="v-serv-card w-full max-w-[212px] lg:w-[212px] lg:min-w-[212px] h-[301px] border-2 rounded-t-[106px] rounded-b-[18px] flex flex-col items-center p-4 pt-6 transition-all duration-200 cursor-pointer hover:-translate-y-2 hover:shadow-[0px_10px_30px_rgba(0,0,0,0.3)] select-none v-reveal v-reveal-fade-up v-delay-400">
+                    <div id="v-service-card-4" class="v-serv-card w-full max-w-[212px] lg:w-[212px] lg:min-w-[212px] h-[301px] border-2 rounded-t-[106px] rounded-b-[18px] flex flex-col items-center p-4 pt-6 transition-all duration-200 cursor-pointer hover:-translate-y-2 hover:shadow-[0px_10px_30px_rgba(0,0,0,0.3)] v-reveal v-reveal-fade-up v-delay-400">
                         <img src="<?php echo royesh_asset_img('services/s-4.svg'); ?>" alt="<?php esc_attr_e('مدیریت دارایی', 'royesh'); ?>" class="h-[41px] w-[43px] object-contain" />
                         <h3 class="font-bold text-[15px] sm:text-base mt-4 text-center tracking-tight">
                             <?php echo esc_html($c4_title); ?>
@@ -153,7 +153,7 @@ $c4_link  = !empty($c4_raw) ? (str_starts_with($c4_raw, 'http') ? $c4_raw : (str
                     </div>
 
                     <!-- CARD 3 -->
-                    <div id="v-service-card-3" class="v-serv-card w-full max-w-[212px] lg:w-[212px] lg:min-w-[212px] h-[301px] border-2 rounded-t-[106px] rounded-b-[18px] flex flex-col items-center p-4 pt-6 transition-all duration-200 cursor-pointer hover:-translate-y-2 hover:shadow-[0px_10px_30px_rgba(0,0,0,0.3)] select-none lg:mt-[42px] v-reveal v-reveal-fade-up v-delay-300">
+                    <div id="v-service-card-3" class="v-serv-card w-full max-w-[212px] lg:w-[212px] lg:min-w-[212px] h-[301px] border-2 rounded-t-[106px] rounded-b-[18px] flex flex-col items-center p-4 pt-6 transition-all duration-200 cursor-pointer hover:-translate-y-2 hover:shadow-[0px_10px_30px_rgba(0,0,0,0.3)] lg:mt-[42px] v-reveal v-reveal-fade-up v-delay-300">
                         <img src="<?php echo royesh_asset_img('services/s-3.svg'); ?>" alt="<?php esc_attr_e('مدیریت نقدینگی', 'royesh'); ?>" class="h-[40px] w-[44px] object-contain" />
                         <h3 class="font-bold text-[15px] sm:text-base mt-4 text-center tracking-tight">
                             <?php echo esc_html($c3_title); ?>
@@ -167,7 +167,7 @@ $c4_link  = !empty($c4_raw) ? (str_starts_with($c4_raw, 'http') ? $c4_raw : (str
                     </div>
 
                     <!-- CARD 2 -->
-                    <div id="v-service-card-2" class="v-serv-card w-full max-w-[212px] lg:w-[212px] lg:min-w-[212px] h-[301px] border-2 rounded-t-[106px] rounded-b-[18px] flex flex-col items-center p-4 pt-6 transition-all duration-200 cursor-pointer hover:-translate-y-2 hover:shadow-[0px_10px_30px_rgba(0,0,0,0.3)] select-none v-reveal v-reveal-fade-up v-delay-200">
+                    <div id="v-service-card-2" class="v-serv-card w-full max-w-[212px] lg:w-[212px] lg:min-w-[212px] h-[301px] border-2 rounded-t-[106px] rounded-b-[18px] flex flex-col items-center p-4 pt-6 transition-all duration-200 cursor-pointer hover:-translate-y-2 hover:shadow-[0px_10px_30px_rgba(0,0,0,0.3)] v-reveal v-reveal-fade-up v-delay-200">
                         <img src="<?php echo royesh_asset_img('services/s-2.svg'); ?>" alt="<?php esc_attr_e('خدمات اعتباری', 'royesh'); ?>" class="h-[38px] w-[44px] object-contain" />
                         <h3 class="font-bold text-[15px] sm:text-base mt-4 text-center tracking-tight">
                             <?php echo esc_html($c2_title); ?>
@@ -181,7 +181,7 @@ $c4_link  = !empty($c4_raw) ? (str_starts_with($c4_raw, 'http') ? $c4_raw : (str
                     </div>
 
                     <!-- CARD 1 -->
-                    <div id="v-service-card-1" class="v-serv-card w-full max-w-[212px] lg:w-[212px] lg:min-w-[212px] h-[301px] border-2 rounded-t-[106px] rounded-b-[18px] flex flex-col items-center p-4 pt-6 transition-all duration-200 cursor-pointer hover:-translate-y-2 hover:shadow-[0px_10px_30px_rgba(0,0,0,0.3)] select-none lg:mt-[42px] v-reveal v-reveal-fade-up v-delay-100">
+                    <div id="v-service-card-1" class="v-serv-card w-full max-w-[212px] lg:w-[212px] lg:min-w-[212px] h-[301px] border-2 rounded-t-[106px] rounded-b-[18px] flex flex-col items-center p-4 pt-6 transition-all duration-200 cursor-pointer hover:-translate-y-2 hover:shadow-[0px_10px_30px_rgba(0,0,0,0.3)] lg:mt-[42px] v-reveal v-reveal-fade-up v-delay-100">
                         <img src="<?php echo royesh_asset_img('services/s-1.svg'); ?>" alt="<?php esc_attr_e('خدمات تأمین مالی', 'royesh'); ?>" class="h-[43px] w-[40px] object-contain" />
                         <h3 class="font-bold text-[15px] sm:text-base mt-4 text-center tracking-tight">
                             <?php echo esc_html($c1_title); ?>

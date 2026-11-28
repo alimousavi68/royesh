@@ -83,7 +83,7 @@ $captcha = royesh_generate_captcha();
     .royesh-captcha-refresh svg { width: 16px; height: 16px; }
 </style>
 
-<section id="contact" dir="rtl" class="w-full bg-white select-none py-24 sm:py-32">
+<section id="contact" dir="rtl" class="w-full bg-white py-24 sm:py-32">
     <div class="max-w-[1440px] mx-auto px-4 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
 
         <!-- RIGHT COLUMN: Contact Form -->

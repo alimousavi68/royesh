@@ -31,7 +31,7 @@ $instagram = get_theme_mod('royesh_instagram', '#');
 $whatsapp = get_theme_mod('royesh_whatsapp', '#');
 ?>
 
-<div dir="rtl" class="w-full relative select-none">
+<div dir="rtl" class="w-full relative">
     
     <!-- NEWSLETTER SECTION -->
     <section id="v-newsletter-section" class="w-full bg-[#F4F0EA] py-12 px-4 md:px-12 relative z-10 border-t border-[#EBE5D7]/40 v-reveal v-reveal-fade-up">
@@ -61,7 +61,7 @@ $whatsapp = get_theme_mod('royesh_whatsapp', '#');
     </section>
 
     <!-- MAIN FOOTER SECTION -->
-    <footer class="w-full relative overflow-hidden pt-16 pb-6 px-4 md:px-12 bg-cover bg-center select-none" style="background-image: url('<?php echo esc_url($footer_bg); ?>')">
+    <footer class="w-full relative overflow-hidden pt-16 pb-6 px-4 md:px-12 bg-cover bg-center" style="background-image: url('<?php echo esc_url($footer_bg); ?>')">
         
         <!-- Dark Green Overlay -->
         <div class="absolute inset-0 bg-[#021f18]/80 z-0"></div>

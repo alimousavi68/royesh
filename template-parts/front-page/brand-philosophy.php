@@ -66,7 +66,7 @@ $c3_desc  = get_theme_mod('royesh_phil_c3_desc', 'توسعه مدل‌های ن�
     }
 </style>
 
-<section id="v-brand-philosophy" dir="rtl" class="w-full select-none">
+<section id="v-brand-philosophy" dir="rtl" class="w-full">
     <div class="max-w-[1150px] mx-auto pt-16 pb-28 px-6 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center lg:min-h-[488px] overflow-visible">
         
         <!-- STACK RIGHT -->

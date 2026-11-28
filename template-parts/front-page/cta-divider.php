@@ -51,7 +51,7 @@ $bg_image    = get_theme_mod('royesh_cta_bg_image', royesh_asset_img('sustainabl
     }
 </style>
 
-<section id="v-cta-divider" dir="rtl" class="w-full relative py-20 px-4 flex items-center justify-center overflow-hidden select-none">
+<section id="v-cta-divider" dir="rtl" class="w-full relative py-20 px-4 flex items-center justify-center overflow-hidden">
     <div class="absolute inset-0 bg-cover bg-center" 
          style="background-image: url('<?php echo esc_url($bg_image); ?>');">
     </div>

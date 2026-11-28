@@ -101,13 +101,13 @@ $is_contact  = is_page('contact');
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?php wp_head(); ?>
 </head>
-<body <?php body_class('min-h-screen bg-white flex flex-col font-sans select-none transition-all duration-200'); ?> dir="rtl">
+<body <?php body_class('min-h-screen bg-white flex flex-col font-sans transition-all duration-200'); ?> dir="rtl">
 <?php wp_body_open(); ?>
 
 <?php get_template_part('template-parts/global/topbar'); ?>
 
 <!-- Main Header Container -->
-<header id="v-main-header" dir="rtl" class="w-full bg-[#F5F4EE] relative select-none z-40 h-[83px] md:h-[83px] px-4 md:px-12 border-b border-[#DED6CA] flex items-center">
+<header id="v-main-header" dir="rtl" class="w-full bg-[#F5F4EE] relative z-40 h-[83px] md:h-[83px] px-4 md:px-12 border-b border-[#DED6CA] flex items-center">
     <div class="max-w-[1440px] mx-auto w-full flex items-center justify-between">
         
         <!-- RIGHT PACKAGE: Logo + Vertical Divider + Header Navigation -->

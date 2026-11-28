@@ -16,7 +16,7 @@ $phone_raw     = preg_replace('/[^\d\+]/', '', $phone);
 $topbar_height = get_theme_mod('royesh_topbar_height', '44');
 ?>
 <!-- Topbar with sleek compact height and perfect vertical centering -->
-<div id="v-topbar" dir="rtl" class="w-full bg-[#014235] select-none transition-all duration-300 flex items-center" style="min-height: <?php echo esc_attr($topbar_height); ?>px; height: <?php echo esc_attr($topbar_height); ?>px;">
+<div id="v-topbar" dir="rtl" class="w-full bg-[#014235] transition-all duration-300 flex items-center" style="min-height: <?php echo esc_attr($topbar_height); ?>px; height: <?php echo esc_attr($topbar_height); ?>px;">
     <div id="v-topbar-content" class="hidden md:flex justify-between items-center max-w-[1440px] mx-auto w-full text-xs md:text-sm px-4 md:px-12 font-sans h-full">
         <!-- Right Side Text (Vertically Centered) -->
         <div id="v-topbar-promo" class="text-white font-medium flex items-center h-full text-[13px] leading-none">

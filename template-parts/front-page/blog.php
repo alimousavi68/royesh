@@ -63,7 +63,7 @@ $demo_fallbacks = [
     }
 </style>
 
-<section id="v-blog" dir="rtl" class="w-full relative pt-16 pb-12 select-none">
+<section id="v-blog" dir="rtl" class="w-full relative pt-16 pb-12">
     
     <div id="v-blog-top-bg" class="absolute top-0 left-0 w-full h-[500px] z-0 overflow-x-hidden">
         <div class="absolute inset-0 opacity-100 pointer-events-none select-none z-0">
@@ -107,7 +107,7 @@ $demo_fallbacks = [
                         $rendered_count++;
                 ?>
                     <div class="swiper-slide">
-                        <div class="v-blog-card-content blog-card relative w-full max-w-[310px] h-[430px] mx-auto select-none rounded-[29px] rounded-t-[99px]">
+                        <div class="v-blog-card-content blog-card relative w-full max-w-[310px] h-[430px] mx-auto rounded-[29px] rounded-t-[99px]">
                             <?php if (has_post_thumbnail()) : ?>
                                 <?php the_post_thumbnail('royesh-blog-card', ['class' => 'absolute top-0 left-0 w-full h-[375px] object-cover rounded-t-[99px] rounded-b-[42px]']); ?>
                             <?php else : ?>
@@ -135,7 +135,7 @@ $demo_fallbacks = [
                         $fb = $demo_fallbacks[$i] ?? $demo_fallbacks[0];
                 ?>
                     <div class="swiper-slide">
-                        <div class="v-blog-card-content blog-card relative w-full max-w-[310px] h-[430px] mx-auto select-none rounded-[29px] rounded-t-[99px]">
+                        <div class="v-blog-card-content blog-card relative w-full max-w-[310px] h-[430px] mx-auto rounded-[29px] rounded-t-[99px]">
                             <img src="<?php echo esc_url($fb['image']); ?>" alt="<?php echo esc_attr($fb['title']); ?>" class="absolute top-0 left-0 w-full h-[375px] object-cover rounded-t-[99px] rounded-b-[42px]" />
                             <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent pointer-events-none rounded-t-[99px] rounded-b-[42px] h-[375px]"></div>
                             <div class="blog-content absolute bottom-0 left-1/2 -translate-x-1/2 w-[90%] z-10 p-5 rounded-[29px] flex flex-col justify-end min-h-[160px] text-white">

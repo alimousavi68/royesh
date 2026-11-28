@@ -14,7 +14,7 @@ $categories = get_the_category();
 $cat_name   = !empty($categories) ? esc_html($categories[0]->name) : esc_html__('اخبار', 'royesh');
 ?>
 
-<div class="news-card group relative w-full h-[450px] mx-auto select-none transition-all duration-300">
+<div class="news-card group relative w-full h-[450px] mx-auto transition-all duration-300">
     <div class="absolute top-0 left-0 w-full h-[375px] overflow-hidden rounded-t-[99px] rounded-b-[42px] shadow-sm">
         <?php if (has_post_thumbnail()) : ?>
             <?php the_post_thumbnail('royesh-blog-card', ['class' => 'w-full h-full object-cover transition-transform duration-500 group-hover:scale-105']); ?>
